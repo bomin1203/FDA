@@ -1,0 +1,76 @@
+=== FDA FF6 Data Audit  (2026-11-09 17:04) ===
+  (캐시 사용: universe)
+[universe] 01_universe.xlsx: 보통주 4,078종목 (금융업 KSIC=K 457, KSIC 없음 115, 상장폐지일 있음 1,451) | Last Updated 2026-10-24
+  (캐시 사용: FDA_ff6_monthly_kospi_1980_2025.xlsx)
+[월별] FDA_ff6_monthly_kospi_1980_2025.xlsx: 종목 3,770 | RET 477,852 ME 327,283 | 기간 1980-01~2025-12 | Last Updated 2026-11-09
+  (캐시 사용: FDA_ff6_monthly_kosdaq_1980_2025.xlsx)
+[월별] FDA_ff6_monthly_kosdaq_1980_2025.xlsx: 종목 2,941 | RET 373,468 ME 369,433 | 기간 1980-01~2025-12 | Last Updated 2026-11-09
+  RET: 두 파일 중복 3,246행 제거 (값 불일치 0건)
+  ME: 두 파일 중복 3,249행 제거 (값 불일치 0건)
+  MKT: 두 파일 중복 9,384행 제거 (값 불일치 0건)
+[필터] 월별 파일 종목 6,694 중 01_universe(보통주)에 있는 종목 4,075, 없는 종목 2,619 (ETF·ETN·리츠·펀드 등 -> 제외)
+       01_universe 종목 중 월별 파일에 없는 종목 3
+  (캐시 사용: ME_dg_mcap_1980_2025.xlsx)
+[월별 ME] dg_mcap_1980_2025.xlsx: 시가총액(백만원) [S410001250] 3,976종목, 730,251 종목-월 (1980-01~2025-12) | Last Updated 2026-11-04
+  (캐시 사용: RET_월별수익률.xlsx)
+[월별 TR] 월별수익률.xlsx: 수정주가수익률(현금배당포함)(%) [S410007900] 3,976종목, 723,458 종목-월 (1980-01~2025-12) | Last Updated 2026-11-04
+[시장] 상장폐지월 시장구분 보정 1,350건 (월말 EX -> 직전 월 시장)
+[상장기간] 상장월(KS/KQ & 최초상장일~상장폐지일) 724,879 종목-월 사용
+   제외: RET 있음 3,937 / ME 있음 10,548 종목-월 (시장구분 KS/KQ 아님 10,344, KS/KQ인데 상장기간 밖 204, 1996-07 이전 KQ 0)
+  (캐시 사용: index)
+[지수] FDA_ff6_index_monthly_1980_2025.xlsx | Last Updated 2026-11-09
+   KOSPI                n= 552  1980-01 ~ 2025-12  (종가지수(포인트))
+   KOSPI_RET            n= 551  1980-02 ~ 2025-12  (수익률(%))
+   KOSPI_MCAP           n= 552  1980-01 ~ 2025-12  (KRX시가총액(백만원))
+   KOSDAQ               n= 354  1996-07 ~ 2025-12  (종가지수(포인트))
+   KOSDAQ_RET           n= 353  1996-08 ~ 2025-12  (수익률(%))
+   KOSDAQ_MCAP          n= 348  1997-01 ~ 2025-12  (KRX시가총액(백만원))
+   KOSDAQ_MCAP_COMMON   n= 354  1996-07 ~ 2025-12  (보통주시가총액(상장예정주식수 포함)(백만원))
+   KOSPI_TR             n= 180  2011-01 ~ 2025-12  (종가지수(포인트))
+   KOSPI_TR_RET         n= 179  2011-02 ~ 2025-12  (수익률(%))
+   KOSDAQ_TR            n= 180  2011-01 ~ 2025-12  (종가지수(포인트))
+   KOSDAQ_TR_RET        n= 179  2011-02 ~ 2025-12  (수익률(%))
+   KOSDAQ 첫 지수값 1996-07 = 1,141.30 (1000 근처면 2004-01-26 기준지수 10배 상향이 과거까지 소급 반영된 계열)
+  (캐시 사용: FDA_ff6_fs_cons_kospi.xlsx)
+[재무 cons] FDA_ff6_fs_cons_kospi.xlsx: 2,873종목, 129,285행, 유형 ['NFS-IFRS(C)']
+  (캐시 사용: FDA_ff6_fs_cons_kosdaq.xlsx)
+[재무 cons] FDA_ff6_fs_cons_kosdaq.xlsx: 2,941종목, 132,345행, 유형 ['NFS-IFRS(C)']
+   KOSPI·KOSDAQ 파일 중복(이전상장 기업) 765행 제거
+  (캐시 사용: FDA_ff6_fs_sep_kospi.xlsx)
+[재무 sep] FDA_ff6_fs_sep_kospi.xlsx: 2,873종목, 129,285행, 유형 ['NFS-IFRS(S)']
+  (캐시 사용: FDA_ff6_fs_sep_kosdaq.xlsx)
+[재무 sep] FDA_ff6_fs_sep_kosdaq.xlsx: 2,941종목, 132,345행, 유형 ['NFS-IFRS(S)']
+   KOSPI·KOSDAQ 파일 중복(이전상장 기업) 765행 제거
+[IFRS 도입] 도입 재무년월이 있는 종목 3,366
+   자산·자본 없이 손익 항목만 있는 행(대부분 매출원가 0) 연결 1,936 / 별도 536 -> 재무제표 없음으로 처리
+[재무 선택] 자료가 있는 기업-회계연도 82,755 (연결 37,212, 별도 45,543)
+   금융업 5,214 / 결산일>2024-12-31 2,954 / 상장기간 밖 21,817 / 비정규 381 / 기간 미확인 0
+   -> 기초통계 표본 54,125 기업-회계연도 (K-GAAP 26,256, K-IFRS 27,869, 미확인 0)
+[검산] PASS  Q1 RET Obs = Q2A RET Obs
+[검산] PASS  Q1 ME Obs = Q2A ME Obs
+[검산] PASS  Q4 RET-only + Both = RET Obs
+[검산] PASS  Q4 ME-only + Both = ME Obs
+[검산] PASS  Valid <= Both
+[검산] PASS  RET<-100 ⊂ RET<-50
+[검산] PASS  1996-07 이전 KOSDAQ 관측 0
+[검산] PASS  Q3 Pre ≥ Post
+[Q1] RET Obs 668,959 (1980–2025), ME Obs 669,120 (1980–2025)
+[Q3]
+ Year  KOSPI  KOSDAQ   RET    ME  VALID  PRE  POST
+ 1980    253     NaN  3025  3025   3025  297   253
+ 1985    279     NaN  3291  3291   3291  325   279
+ 1990    539     NaN  6342  6342   6342  627   539
+ 1995    617     NaN  7197  7197   7197  714   617
+ 1996    656   292.0  9252  9253   9252 1083   948
+ 1997    670   345.0 11518 11521  11518 1152  1014
+ 2000    636   532.0 12803 12810  12803 1285  1167
+ 2005    621   927.0 17638 17646  17638 1631  1547
+ 2010    677  1072.0 19764 19775  19764 1842  1746
+ 2015    690  1131.0 20858 20865  20858 1916  1821
+ 2020    731  1429.0 25180 25183  25180 2275  2160
+ 2025    773  1732.0 29362 29363  29362 2714  2505
+[Q4] RET < -100% 0, RET = -100% 0, RET > +100% 3,094, RET < -50% 2,491, ME <= 0 0, Total Equity <= 0 1,104, Total Assets <= 0 0, RET present / ME missing 0, RET missing / ME present 161, Both RET & ME present 668,959, Valid RET–ME Obs 668,959, _both_missing 4,845
+     (참고) 상장월 중 RET·ME 모두 결측 4,845 종목-월
+[MKT] 두 시장 결합 시작월(KRX시가총액 기준) 1997-02
+[출력] /tmp/claude-0/-home-claude/62b59c85-e9ea-540e-b20f-613a3274a645/scratchpad/work/output/FDA_ff6_data_check.xlsx
+[출력] panel_monthly.csv (724,879행), annual_selected.csv (82,755행)

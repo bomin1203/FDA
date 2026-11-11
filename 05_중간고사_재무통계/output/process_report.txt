@@ -1,0 +1,41 @@
+[01] 01_universe.xlsx: 종목 4,078개 (상장폐지일 있는 종목 1451개)
+     KSIC=K(금융) 457개 제외, KSIC 없음 115개(제외하지 않음)
+[02 연결] 02_acct_consolidated_GAAP_1981-2012.xlsx/rows0001-1000: 행 3,000, 연도 1981–2012
+[02 연결] 02_acct_consolidated_GAAP_1981-2012.xlsx/rows1001-2000: 행 3,000, 연도 1981–2012
+[02 연결] 02_acct_consolidated_GAAP_1981-2012.xlsx/rows2001-3000: 행 3,000, 연도 1981–2012
+[02 연결] 02_acct_consolidated_GAAP_1981-2012.xlsx/rows3001-4000: 행 3,000, 연도 1981–2012
+[02 연결] 02_acct_consolidated_GAAP_1981-2012_add78.xlsx/add78: 행 234, 연도 1981–2012
+[02 연결] 02_acct_consolidated_IFRS_2009-2025.xlsx/rows0001-0500: 행 1,500, 연도 2009–2025
+[02 연결] 02_acct_consolidated_IFRS_2009-2025.xlsx/rows0501-1500: 행 3,000, 연도 2009–2025
+[02 연결] 02_acct_consolidated_IFRS_2009-2025.xlsx/rows1501-2500: 행 3,000, 연도 2009–2025
+[02 연결] 02_acct_consolidated_IFRS_2009-2025.xlsx/rows2501-3500: 행 3,000, 연도 2009–2025
+[02 연결] 02_acct_consolidated_IFRS_2009-2025.xlsx/rows3501-4000: 행 1,500, 연도 2009–2025
+[02 연결] 02_acct_consolidated_IFRS_2009-2025_add78.xlsx/add78: 행 234, 연도 2009–2025
+[03 별도] 03_acct_separate_GAAP_1981-2012.xlsx/rows0001-1000: 행 3,000, 연도 1981–2012
+[03 별도] 03_acct_separate_GAAP_1981-2012.xlsx/rows1001-2000: 행 3,000, 연도 1981–2012
+[03 별도] 03_acct_separate_GAAP_1981-2012.xlsx/rows2001-3000: 행 3,000, 연도 1981–2012
+[03 별도] 03_acct_separate_GAAP_1981-2012.xlsx/rows3001-4000: 행 3,000, 연도 1981–2012
+[03 별도] 03_acct_separate_GAAP_1981-2012_add78.xlsx/add78: 행 234, 연도 1981–2012
+[03 별도] 03_acct_separate_IFRS_2009-2025.xlsx/rows0001-1000: 행 3,000, 연도 2009–2025
+[03 별도] 03_acct_separate_IFRS_2009-2025.xlsx/rows1001-2000: 행 3,000, 연도 2009–2025
+[03 별도] 03_acct_separate_IFRS_2009-2025.xlsx/rows2001-3000: 행 3,000, 연도 2009–2025
+[03 별도] 03_acct_separate_IFRS_2009-2025.xlsx/rows3001-4000: 행 3,000, 연도 2009–2025
+[03 별도] 03_acct_separate_IFRS_2009-2025_add78.xlsx/add78: 행 234, 연도 2009–2025
+[04] 04_market_dec.xlsx/rows0001-1000: 행 2,000, 연도 1981–2025
+[04] 04_market_dec.xlsx/rows1001-2000: 행 2,000, 연도 1981–2025
+[04] 04_market_dec.xlsx/rows2001-3000: 행 2,000, 연도 1981–2025
+[04] 04_market_dec.xlsx/rows3001-4000: 행 2,000, 연도 1981–2025
+[04] 04_market_dec_add78.xlsx/add78: 행 156, 연도 1981–2025
+     시장구분 코드 분포: EX 121,149, KQ 31,735, KS 29,739, K-OTC 587, KN 300
+[점검] 02 연결: 종목 4,078개 / 01에 있는데 빠진 종목 0개 / 01에 없는 종목 0개
+[점검] 03 별도: 종목 4,078개 / 01에 있는데 빠진 종목 0개 / 01에 없는 종목 0개
+[점검] 04 시장: 종목 4,078개 / 01에 있는데 빠진 종목 0개 / 01에 없는 종목 0개
+[IFRS/GAAP] 같은 종목-연도에 둘 다 있는 경우: 연결 4,637건(변수 구성 다름 1), 별도 9,560건(다름 3) -> IFRS 사용
+[D5] 종목-연도 82,791개: 연결 37,221 / 별도 45,570
+[출력] FDA_midterm_counts.csv: 135행
+[출력] FDA_midterm_stats.csv: 135행
+[출력] FDA_midterm_hist.csv: 132행
+[검산] N_DEC 일부: 1981 255, 1990 539, 1996 947, 2000 1,135, 2010 1,660, 2020 2,138, 2025 2,475
+[검산] 1981–1995 시장관측 중 KOSDAQ(KQ) 0건 (0이어야 정상)
+[검산] 삼성전자 2025 TA = 566,942,110 백만원 (약 567조원)
+[검산] hist 합 = stats n: 확인됨 (assert)
